@@ -259,7 +259,7 @@ Provides quick access to link:https://alchemists.io[Alchemists] resources.
 
 image:https://alchemists.io/images/projects/pennyworth/screenshots/dry.png[Dry Gems,width=706,height=631,role=focal_point]
 
-Provides quick access to link:https://dry-rb.org[Dry RB] resources.
+Provides quick access to link:https://hanakai.org/dry[Dry RB] resources.
 
 1. link:https://alchemists.io/public/alfred/workflows/dry.alfredworkflow[Download] and double
    click to install.
