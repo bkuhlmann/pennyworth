@@ -35,7 +35,7 @@ module Pennyworth
       end
 
       def parse_items page
-        parser.parse(page).xpath('//*[@id="content"]//ul/li')
+        parser.parse(page).xpath('//*[@id="content"]/ul[1]/li')
       end
 
       def build_record item
