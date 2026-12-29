@@ -32,7 +32,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "http", "~> 6.0"
   spec.add_dependency "infusible", "~> 6.0"
   spec.add_dependency "nokogiri", "~> 1.19.4"
-  spec.add_dependency "rack", "~> 3.1"
+  spec.add_dependency "rack", "~> 3.2"
   spec.add_dependency "refinements", "~> 15.0"
   spec.add_dependency "runcom", "~> 14.0"
   spec.add_dependency "sod", "~> 3.0"
