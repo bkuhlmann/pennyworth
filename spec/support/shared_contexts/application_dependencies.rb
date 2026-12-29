@@ -9,7 +9,7 @@ RSpec.shared_context "with application dependencies" do
 
   before do
     settings.with! Etcher.call(
-      Pennyworth::Container[:registry].remove_loader(1),
+      Pennyworth::Container[:registry].remove_loader(:xdg),
       git_hub_organization: "acme",
       git_hub_user: "test",
       ruby_gems_owner: "test"

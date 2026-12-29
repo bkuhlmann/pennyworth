@@ -14,8 +14,8 @@ module Pennyworth
 
     register :registry, as: :fresh do
       Etcher::Registry.new(contract: Configuration::Contract, model: Configuration::Model)
-                      .add_loader(:yaml, self[:defaults_path])
-                      .add_loader(:yaml, self[:xdg_config].active)
+                      .add_loader(:yaml, as: :defaults, with: self[:defaults_path])
+                      .add_loader(:yaml, as: :xdg, with: self[:xdg_config].active)
                       .add_transformer(:format, :htmx_extensions_uri)
                       .add_transformer(:format, :htmx_patterns_uri)
                       .add_transformer(:format, :htmx_references_uri)
