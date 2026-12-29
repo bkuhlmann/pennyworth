@@ -28,7 +28,7 @@ Gem::Specification.new do |spec|
   spec.add_dependency "containable", "~> 3.0"
   spec.add_dependency "core", "~> 4.0"
   spec.add_dependency "etcher", "~> 5.0"
-  spec.add_dependency "ghub", "~> 2.0"
+  spec.add_dependency "ghub", "~> 3.0"
   spec.add_dependency "http", "~> 6.0"
   spec.add_dependency "infusible", "~> 6.0"
   spec.add_dependency "nokogiri", "~> 1.19.4"
